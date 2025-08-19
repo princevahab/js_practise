@@ -1,0 +1,110 @@
+.main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    height: 570px;
+    width: 400px;
+    border: 5px solid orange;
+    margin-left:500px ;
+    margin-top: 40px;
+    border-radius: 50px;
+}
+*{
+    background-color:black;
+}
+h1{
+    font-size: 40px;
+    color: white;
+}
+.main1 input{
+    height: 60px;
+    width: 280px;
+    margin-bottom: 10px;
+    outline: none;
+    border: none;
+    background: transparent;
+    color: white;    
+    font-size: 30px;
+
+
+}
+.main2 button{
+    height: 60px;
+    width: 60px;
+    border-radius: 50px;
+    margin: 5px 5px 5px 5px;
+    border: none;
+    background-color: gray;
+    color: white;
+    font-size: 15px;
+
+}
+
+
+.main3 button{
+    height: 60px;
+    width: 60px;
+    border-radius: 50px;
+    margin: 5px 5px 5px 5px;
+        border: none;
+            background-color: gray;
+            color: white;
+    font-size: 20px;
+
+
+
+
+}
+.main4 button{
+    height: 60px;
+    width: 60px;
+    border-radius: 50px;
+    margin: 5px 5px 5px 5px;
+    border: none;
+        background-color: gray;
+        color: white;
+    font-size: 20px;
+
+
+
+
+}
+.main5 button{
+    height: 60px;
+    width: 60px;
+    border-radius: 50px;
+    margin: 5px 5px 5px 5px;
+    border: none;
+    background-color: gray;
+    color: white;
+    font-size: 20px;
+
+}
+.k{
+    height: 60px;
+    width: 60px;
+    border-radius: 50px;
+    margin: 5px 5px 5px 5px;
+        border: none;
+            background-color: gray;
+            color: white;
+    font-size: 20px;
+
+
+
+
+}
+.h {
+    height: 60px;
+    width: 143px;
+    border-radius: 50px;
+        border: none;
+            background-color: gray;
+            color: white;
+    font-size: 20px;
+
+
+
+}

@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="airthmetic-operations.js"> </script>
+    <link rel="stylesheet" href="operations.css">
+</head>
+<body>
+  <div class="main">
+    <h1>CALCULATOR</h1>
+    <div class="main0">
+    <div class="main1">
+        <input type="text" id="v1">
+    </div>
+    <div class="main2">
+        <button onclick="CleareScreen()">AC</button>
+        <button onclick="display('+/_')">+/_</button>
+        <button onclick="display('%')">%</button>
+        <button style="background-color: orange;">/</button>
+    </div>
+    <div class="main3">
+         <button onclick="display(7)">7</button>
+         <button onclick="display(8)">8</button>
+         <button onclick="display(9)">9</button>
+         <button onclick="display('*')" style="background-color: orange;">*</button>
+    </div>
+    <div class="main4">
+        <button onclick="display(4)">4</button>
+        <button onclick="display(5)">5</button>
+        <button onclick="display(6)">6</button>
+        <button onclick="display('-')" style="background-color: orange;">-</button>
+    </div>
+    <div class="main5">
+        <button onclick="display(1)">1</button>
+        <button onclick="display(2)">2</button>
+        <button onclick="display(3)">3</button>
+        <button onclick="display('+')" style="background-color: orange;">+</button>
+    </div>
+    <div class="main6">
+        <button onclick="display(0)" class="h">0</button>
+        <button onclick="display('.')"  class="k">.</button>
+        <button onclick="solve()" class="k" style="background-color: orange;">=</button>
+    </div>
+  </div>
+  </div>
+    
+</body>
+</html>

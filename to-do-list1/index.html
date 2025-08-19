@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List 1</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="todolist.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <div class="main1">
+        <div class="main2">
+            <h1>To Do List</h1>
+            <div class="button">
+                <button onclick="button()">ADD TASK</button>
+            </div>
+            <div class="s1">
+                <table>
+                    <thead>
+                <tr>
+                    <td id="name">Team member</td>
+                    <td id="task">Task Description</td>
+                    <td id="priority">Priority </td>
+                    <td id="duedate">Duedate</td>
+                    <td id="action">Action</td>
+                </tr>
+                </thead>
+            
+
+            <tbody id="tbody" class="border">
+                
+            </tbody>
+            </table>
+            </div>
+           
+            <div class="s2" id="s2">
+                 <i class="fa-solid fa-xmark" onclick="addlist()"></i>
+                 <div class="ss">
+                <label>Member name:-</label>
+                <input type="text" id="membername"> <br> <br>
+                <label>Task Description:-</label>
+                <input type="text" id="task"> <br> <br>
+                <label>Priority:</label>
+                <select name="" id="priority">
+                    <option value="">select</option>
+                    <option  id="high">High Priority</option>
+                    <option  id="medium">medium Priority</option>
+                    <option  id="low">low Priority</option>
+                </select> <br> <br>
+                <label>Date:-</label>
+                <input type="date" id="date"> <br> <br>
+
+                <button id="addlist" onclick="list()">Add to list</button>
+                <button>Clear</button>
+            </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+
+</html>
